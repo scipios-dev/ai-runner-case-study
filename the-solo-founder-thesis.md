@@ -9,7 +9,7 @@ version: v0.1
 
 Advanced reasoning models have already crossed a threshold. A single technically capable person can now run the full launch sequence of a software startup — strategy, product, engineering, operations — without a team.
 
-This is not a forecast. It is a present-tense claim, and it is being tested in real time, under real constraints, with real numbers. The numbers are published as they arrive. The failures are published with them.
+This is not a forecast. It is a present-tense claim, and it is being tested in real time, under real constraints, with real numbers. The numbers are published as they arrive. The failures behind them drove the architecture; the record curates what is representative, and says so.
 
 The bet is not that AI will eventually enable solo founders. The bet is that it already does — for the person who knows how to use it.
 
@@ -27,7 +27,7 @@ The first claim is the visible one. The second is the deeper one, and the harder
 
 One measured result, stated plainly.
 
-A universal code-generation pipeline — built by one person, off-hours, under rate-limit constraint — produced 100% post-mortem scores across three independent specifications at once. Average quality, 0.77. Cost, thirty cents per run, on a small and inexpensive model.
+A universal code-generation pipeline — built by one person, off-hours, under rate-limit constraint — produced 100% post-mortem scores across three independent specifications at once — a completion-and-pass measure, not the same axis as the reviewer-quality average. Average quality, 0.77. Cost, thirty cents per run, on a small and inexpensive model.
 
 The point is not the score. The point is *why* the score happened. The architecture — isolation, a swarm of reviewers, hard quality gates — produced better output than a more expensive model would have. The quality came from the structure, not from the size of the model behind it.
 
@@ -57,7 +57,7 @@ Near term: the loop runs cleanly enough to be described in concrete terms rather
 
 Medium term: the pipeline becomes a set of independent, composable tools — and the operator runs a portfolio, not a single product, from the same setup.
 
-Long term: the cognitive-extension loop becomes something other people can use. The meta-success is not a perfect outcome. It is a credible, falsifiable result that another solo builder can learn from — because it was measured honestly, including where it failed.
+Long term: the cognitive-extension loop becomes something other people can use. The meta-success is not a perfect outcome. It is a credible, falsifiable result that another solo builder can learn from — because it was measured honestly, and candid about what the record curates out.
 
 ## The honest part
 
